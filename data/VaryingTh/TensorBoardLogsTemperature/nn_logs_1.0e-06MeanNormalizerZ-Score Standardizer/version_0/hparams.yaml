@@ -1,0 +1,13 @@
+batch_size: 126
+hidden_units:
+- 36
+- 258
+- 218
+- 164
+- 150
+- 156
+learning_rate: 0.000566
+n_inputs: 1
+n_outputs: 28
+scaler_features: Z-Score Standardizer
+scaler_outputs: MeanNormalizer

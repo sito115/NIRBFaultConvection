@@ -1,0 +1,23 @@
+,quantity
+aspect_ratio_dip,1.0 dimensionless
+aspect_ratio_strike,1.25 dimensionless
+dip,1.0471975511965976 radian
+fault_Cp,800.0 meter ** 2 / kelvin / second ** 2
+fault_k_long,2.7891e-14 meter ** 2
+fault_k_trans,1.5e-13 meter ** 2
+fault_lambda,2.0 kilogram * meter / kelvin / second ** 3
+fault_phi,0.2 dimensionless
+fault_rho,2500.0 kilogram / meter ** 3
+fault_width,50.0 meter
+H,4000.0 meter
+host_Cp,800.0 meter ** 2 / kelvin / second ** 2
+host_k,1e-18 meter ** 2
+host_lambda,2.0 kilogram * meter / kelvin / second ** 3
+host_phi,0.001 dimensionless
+host_rho,2500.0 kilogram / meter ** 3
+m,0.0 dimensionless
+n,2.0 dimensionless
+strike,1.5707963267948966 radian
+T_c,293.15 kelvin
+T_h,453.15 kelvin
+Tgrad,(T_h-T_c)/H
