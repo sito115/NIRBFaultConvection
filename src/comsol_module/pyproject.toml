@@ -5,12 +5,8 @@ description = "Module to read and process output vtus/txt files from COMSOL."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "attrs>=25.3.0",
-    "matplotlib>=3.10.1",
-    "nbformat>=5.10.4",
-    "numpy>=2.2.4",
-    "pandas>=2.2.3",
-    "pydantic>=2.11.3",
-    "pyvista>=0.44.2",
-    "scipy>=1.15.2",
+    "numpy~=2.2.4", 
+    "pandas~=2.2.3",
+    "pydantic~=2.11.3",
+    "pyvista~=0.44.2",
 ]
